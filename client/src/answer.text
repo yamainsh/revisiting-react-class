@@ -1,0 +1,12 @@
+- NPM คืออะไร
+: node package manager ใช้สำหรับจัดการ library ต่างๆของ javascript
+
+- Vite คืออะไร
+: build tool สำหรับ app web ใช้แสดงผลการแก้ไข code ของ web แบบ real time
+
+- React Folder structure ด้านล่างแต่ละตัวคืออะไร
+    - package.json : ไฟล์เก็บข้อมูลและการตั้งค่าของโปรเจกต์
+    - node_modules : เก็บ Package และ Library ต่าง ๆ ที่ติดตั้งผ่าน NPM
+    - .gitignore : กำหนดว่าไฟล์หรือ Folder ใดบ้างที่ Git จะไม่ติดตาม (Track)
+    - App.jsx : ไฟล์ที่ใช้สร้าง React Componen ต่างๆคือ render ข้อมูบนหน้าเว็บ
+    
